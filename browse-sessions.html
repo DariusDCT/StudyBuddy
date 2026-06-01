@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sesiuni disponibile | StudyBuddy</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+  <script src="js/auth.js" defer></script>
+  <script src="js/sessions.js" defer></script>
+</head>
+<body data-page="browse-sessions">
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="logo" href="index.html"><span class="logo-mark">SB</span><span>StudyBuddy</span></a>
+      <nav class="nav-links" aria-label="Navigație principală">
+        <a href="index.html" data-nav="home">Acasă</a>
+        <a href="browse-sessions.html" data-nav="browse-sessions">Sesiuni</a>
+        <a href="create-session.html" data-nav="create-session" data-auth-only>Creează sesiune</a>
+        <a href="dashboard.html" data-nav="dashboard" data-auth-only>Dashboard</a>
+        <a href="admin.html" data-nav="admin" data-admin-only>Admin</a>
+        <a href="about.html" data-nav="about">Despre</a>
+        <a href="login.html" data-guest-only>Login</a>
+        <a class="btn btn-small btn-primary" href="register.html" data-guest-only>Înregistrare</a>
+        <a class="nav-user" href="profile.html" data-auth-only data-current-user></a>
+        <button type="button" data-auth-only data-logout>Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container">
+      <section class="page-title">
+        <div class="breadcrumb">StudyBuddy / Sesiuni</div>
+        <h1>Sesiuni de studiu disponibile</h1>
+        <p>Caută sesiuni create de studenți și înscrie-te la cele care se potrivesc programului tău.</p>
+      </section>
+
+      <section class="panel filter-panel" aria-label="Filtrare sesiuni">
+        <form class="filter-form" data-filter-form>
+          <div class="form-group">
+            <label for="subject">Materie</label>
+            <input id="subject" name="subject" type="search" placeholder="ex: Programare Web">
+          </div>
+          <div class="form-group">
+            <label for="faculty">Facultate</label>
+            <input id="faculty" name="faculty" type="search" placeholder="ex: ETTI">
+          </div>
+          <div class="form-group">
+            <label for="date">Dată</label>
+            <input id="date" name="date" type="date">
+          </div>
+          <div class="form-group">
+            <label for="format">Format</label>
+            <select id="format" name="format">
+              <option value="">Oricare</option>
+              <option value="online">Online</option>
+              <option value="fizic">Fizic</option>
+            </select>
+          </div>
+          <button class="btn btn-secondary" type="button" data-clear-filters>Resetează</button>
+        </form>
+      </section>
+
+      <section class="session-grid" data-sessions-list aria-live="polite"></section>
+      <div class="empty-state" data-empty-state hidden>
+        <h2>Nu există sesiuni pentru filtrele alese</h2>
+        <p>Încearcă alte criterii sau creează o sesiune nouă.</p>
+        <a class="btn btn-primary" href="create-session.html">Creează sesiune</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <span>© 2026 StudyBuddy</span>
+      <span>Proiect Programare Web</span>
+    </div>
+  </footer>
+</body>
+</html>

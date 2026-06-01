@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyBuddy | Găsește parteneri de studiu</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+  <script src="js/auth.js" defer></script>
+  <script src="js/sessions.js" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="logo" href="index.html"><span class="logo-mark">SB</span><span>StudyBuddy</span></a>
+      <nav class="nav-links" aria-label="Navigație principală">
+        <a href="index.html" data-nav="home">Acasă</a>
+        <a href="browse-sessions.html" data-nav="browse-sessions">Sesiuni</a>
+        <a href="create-session.html" data-nav="create-session" data-auth-only>Creează sesiune</a>
+        <a href="dashboard.html" data-nav="dashboard" data-auth-only>Dashboard</a>
+        <a href="admin.html" data-nav="admin" data-admin-only>Admin</a>
+        <a href="about.html" data-nav="about">Despre</a>
+        <a href="login.html" data-guest-only>Login</a>
+        <a class="btn btn-small btn-primary" href="register.html" data-guest-only>Înregistrare</a>
+        <a class="nav-user" href="profile.html" data-auth-only data-current-user></a>
+        <button type="button" data-auth-only data-logout>Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Platformă pentru studenți</span>
+          <h1>Găsește rapid colegi cu care să înveți eficient.</h1>
+          <p>StudyBuddy conectează studenții care au aceeași materie, același examen sau același proiect de pregătit. Creezi o sesiune, alegi data și formatul, iar colegii se pot înscrie.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="browse-sessions.html">Vezi sesiuni disponibile</a>
+            <a class="btn btn-secondary" href="create-session.html">Creează sesiune</a>
+          </div>
+          <div class="stats-strip" aria-label="Statistici platformă">
+            <div class="stat-card"><strong data-session-count>0</strong><span>sesiuni active</span></div>
+            <div class="stat-card"><strong data-user-count>0</strong><span>studenți demo</span></div>
+            <div class="stat-card"><strong data-online-count>0</strong><span>sesiuni online</span></div>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="Previzualizare platformă StudyBuddy">
+          <div class="mock-window">
+            <div class="mock-topbar"><span></span><span></span><span></span></div>
+            <div class="mock-content">
+              <div class="mock-session">
+                <strong>Recapitulare TPSM</strong>
+                <p>Online • 18:00 • 6 participanți</p>
+              </div>
+              <div class="mock-session">
+                <strong>Programare Web</strong>
+                <p>Fizic • Biblioteca facultății • HTML/CSS/JS</p>
+              </div>
+              <div class="mock-session">
+                <strong>Baze de date</strong>
+                <p>Proiect SQL • echipă de lucru</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Funcționalități principale</h2>
+            <p>Proiectul include funcționalități realiste pentru un site universitar: conturi, sesiuni, filtre, profil și administrare simulată.</p>
+          </div>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon">1</div>
+            <h3>Creează cont</h3>
+            <p class="muted">Studenții își pot crea un profil cu facultate, an de studiu și date de autentificare.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">2</div>
+            <h3>Publică sesiuni</h3>
+            <p class="muted">Orice student autentificat poate propune o sesiune de studiu cu dată, oră, materie și descriere.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">3</div>
+            <h3>Caută parteneri</h3>
+            <p class="muted">Sesiunile pot fi filtrate după materie, facultate, dată sau format online/fizic.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-panel">
+          <div>
+            <h2>Ai un examen sau proiect de pregătit?</h2>
+            <p>Creează o sesiune de studiu și lasă colegii interesați să se înscrie.</p>
+          </div>
+          <a class="btn btn-secondary" href="register.html">Începe acum</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <span>© 2026 StudyBuddy</span>
+      <span>Proiect Programare Web • HTML, CSS, JavaScript și localStorage</span>
+    </div>
+  </footer>
+</body>
+</html>

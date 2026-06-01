@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autentificare | StudyBuddy</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+  <script src="js/auth.js" defer></script>
+  <script src="js/sessions.js" defer></script>
+</head>
+<body class="auth-page" data-page="login">
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="logo" href="index.html"><span class="logo-mark">SB</span><span>StudyBuddy</span></a>
+      <nav class="nav-links" aria-label="Navigație principală">
+        <a href="index.html" data-nav="home">Acasă</a>
+        <a href="browse-sessions.html" data-nav="browse-sessions">Sesiuni</a>
+        <a href="register.html" data-guest-only>Înregistrare</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-layout">
+    <section class="auth-card">
+      <span class="eyebrow">Autentificare</span>
+      <h1>Intră în cont</h1>
+      <p>Autentificarea este simulată local, folosind date salvate în browser.</p>
+      <form data-login-form class="form-grid">
+        <div class="form-group full">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="nume@email.ro" required>
+        </div>
+        <div class="form-group full">
+          <label for="password">Parolă</label>
+          <input id="password" name="password" type="password" placeholder="Parola contului" required>
+        </div>
+        <div class="form-actions full">
+          <button class="btn btn-primary" type="submit">Autentifică-te</button>
+          <a class="btn btn-secondary" href="register.html">Nu am cont</a>
+          <a class="btn btn-ghost" href="reset-password.html">Am uitat parola</a>
+        </div>
+      </form>
+      <div class="demo-box">
+        <strong>Conturi demo pentru testare</strong>
+        <p class="small">Student: maria@studybuddy.ro / parola123<br>Admin: admin@studybuddy.ro / admin123</p>
+        <div class="demo-actions">
+          <button class="btn btn-small btn-ghost" type="button" data-demo-login="student">Completează student</button>
+          <button class="btn btn-small btn-ghost" type="button" data-demo-login="admin">Completează admin</button>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil | StudyBuddy</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+  <script src="js/auth.js" defer></script>
+  <script src="js/sessions.js" defer></script>
+</head>
+<body data-page="profile">
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="logo" href="index.html"><span class="logo-mark">SB</span><span>StudyBuddy</span></a>
+      <nav class="nav-links" aria-label="Navigație principală">
+        <a href="index.html" data-nav="home">Acasă</a>
+        <a href="browse-sessions.html" data-nav="browse-sessions">Sesiuni</a>
+        <a href="create-session.html" data-nav="create-session" data-auth-only>Creează sesiune</a>
+        <a href="dashboard.html" data-nav="dashboard" data-auth-only>Dashboard</a>
+        <a href="admin.html" data-nav="admin" data-admin-only>Admin</a>
+        <a href="about.html" data-nav="about">Despre</a>
+        <a class="nav-user" href="profile.html" data-auth-only data-current-user></a>
+        <button type="button" data-auth-only data-logout>Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container">
+      <section class="page-title">
+        <div class="breadcrumb">StudyBuddy / Profil</div>
+        <h1>Profilul meu</h1>
+        <p>Actualizează informațiile contului tău și schimbă parola dacă este necesar.</p>
+      </section>
+
+      <div class="dashboard-grid">
+        <section class="panel">
+          <div class="section-header">
+            <div>
+              <h2>Date cont</h2>
+              <p>Rol curent: <strong data-profile-role>Student</strong></p>
+            </div>
+          </div>
+          <form class="form-grid" data-profile-form>
+            <div class="form-group">
+              <label for="username">Username</label>
+              <input id="username" name="username" type="text" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required>
+            </div>
+            <div class="form-group">
+              <label for="faculty">Facultate</label>
+              <input id="faculty" name="faculty" type="text" required>
+            </div>
+            <div class="form-group">
+              <label for="year">An de studiu</label>
+              <select id="year" name="year" required>
+                <option value="1">Anul 1</option>
+                <option value="2">Anul 2</option>
+                <option value="3">Anul 3</option>
+                <option value="4">Anul 4</option>
+                <option value="master">Master</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="bio">Descriere scurtă</label>
+              <textarea id="bio" name="bio" placeholder="Scrie câteva cuvinte despre stilul tău de învățare."></textarea>
+            </div>
+            <div class="form-actions full">
+              <button class="btn btn-primary" type="submit">Salvează profilul</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel">
+          <div class="section-header">
+            <div>
+              <h2>Schimbare parolă</h2>
+              <p>Parola este salvată local doar pentru demonstrația proiectului.</p>
+            </div>
+          </div>
+          <form class="form-grid" data-password-form>
+            <div class="form-group full">
+              <label for="oldPassword">Parola veche</label>
+              <input id="oldPassword" name="oldPassword" type="password" required>
+            </div>
+            <div class="form-group full">
+              <label for="newPassword">Parola nouă</label>
+              <input id="newPassword" name="newPassword" type="password" minlength="6" required>
+            </div>
+            <div class="form-group full">
+              <label for="confirmNewPassword">Confirmă parola nouă</label>
+              <input id="confirmNewPassword" name="confirmNewPassword" type="password" minlength="6" required>
+            </div>
+            <div class="form-actions full">
+              <button class="btn btn-secondary" type="submit">Schimbă parola</button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

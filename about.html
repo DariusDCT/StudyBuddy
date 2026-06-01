@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Despre proiect | StudyBuddy</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+  <script src="js/auth.js" defer></script>
+  <script src="js/sessions.js" defer></script>
+</head>
+<body data-page="about">
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="logo" href="index.html"><span class="logo-mark">SB</span><span>StudyBuddy</span></a>
+      <nav class="nav-links" aria-label="Navigație principală">
+        <a href="index.html" data-nav="home">Acasă</a>
+        <a href="browse-sessions.html" data-nav="browse-sessions">Sesiuni</a>
+        <a href="create-session.html" data-nav="create-session" data-auth-only>Creează sesiune</a>
+        <a href="dashboard.html" data-nav="dashboard" data-auth-only>Dashboard</a>
+        <a href="admin.html" data-nav="admin" data-admin-only>Admin</a>
+        <a href="about.html" data-nav="about">Despre</a>
+        <a href="login.html" data-guest-only>Login</a>
+        <a class="btn btn-small btn-primary" href="register.html" data-guest-only>Înregistrare</a>
+        <a class="nav-user" href="profile.html" data-auth-only data-current-user></a>
+        <button type="button" data-auth-only data-logout>Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container">
+      <section class="page-title">
+        <div class="breadcrumb">StudyBuddy / Despre</div>
+        <h1>Despre StudyBuddy</h1>
+        <p>StudyBuddy este un proiect de Programare Web orientat spre utilitate reală: conectarea studenților care vor să studieze împreună.</p>
+      </section>
+
+      <section class="section">
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon">🎯</div>
+            <h3>Scop</h3>
+            <p class="muted">Aplicația reduce dificultatea de a găsi colegi potriviți pentru pregătirea examenelor, proiectelor și temelor.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">👥</div>
+            <h3>Utilizatori</h3>
+            <p class="muted">Platforma este destinată studenților, iar administratorii pot menține conținutul organizat și relevant.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🧩</div>
+            <h3>Mod de utilizare</h3>
+            <p class="muted">Utilizatorul își creează cont, caută sesiuni existente sau publică propria sesiune de studiu.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <div>
+            <h2>Fluxuri principale</h2>
+            <p>Aceste fluxuri corespund cazurilor de utilizare definite pentru proiect.</p>
+          </div>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-number">1</div>
+            <h3>Înregistrare și autentificare</h3>
+            <p class="muted">Vizitatorul își creează cont, apoi se autentifică pentru a avea acces la dashboard și la funcțiile de student.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-number">2</div>
+            <h3>Creare sesiune</h3>
+            <p class="muted">Studentul completează formularul cu materie, facultate, dată, oră, format, locație și descriere.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-number">3</div>
+            <h3>Căutare sesiuni</h3>
+            <p class="muted">Utilizatorii pot filtra sesiunile după materie, facultate, dată sau format online/fizic.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-number">4</div>
+            <h3>Administrare</h3>
+            <p class="muted">Administratorul poate vedea utilizatorii și poate șterge sesiuni nepotrivite, simulând moderarea platformei.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Tehnologii folosite</h2>
+        <p class="muted">Proiectul este realizat cu HTML semantic, CSS responsive și JavaScript simplu. Datele sunt salvate în localStorage, deci nu este necesar server sau bază de date pentru rularea locală.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <span>© 2026 StudyBuddy</span>
+      <span>Proiect Programare Web</span>
+    </div>
+  </footer>
+</body>
+</html>
